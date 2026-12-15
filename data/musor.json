@@ -1,78 +1,6 @@
 {
- "frissitve": "2026-12-14T19:22:41+00:00",
+ "frissitve": "2026-12-15T23:12:34+00:00",
  "tv": [
-  {
-   "orszag": "us",
-   "csatorna": "ScreenPix",
-   "cim": "Master of the World",
-   "alcim": "",
-   "ev": 1961,
-   "kezd": "2026-12-14T18:25:00+00:00",
-   "perc": 100
-  },
-  {
-   "orszag": "mx",
-   "csatorna": "Canal Disney Channel (México)",
-   "cim": "20.000 Leguas De Viaje Submari",
-   "alcim": "",
-   "ev": null,
-   "kezd": "2026-12-14T21:30:00-06:00",
-   "perc": 30
-  },
-  {
-   "orszag": "ca",
-   "csatorna": "Rewind",
-   "cim": "The Light at the Edge of the World",
-   "alcim": "",
-   "ev": 1971,
-   "kezd": "2026-12-15T04:00:00+00:00",
-   "perc": 150
-  },
-  {
-   "orszag": "es",
-   "csatorna": "La Otra",
-   "cim": "La vuelta al mundo de Willy Fog",
-   "alcim": "",
-   "ev": null,
-   "kezd": "2026-12-15T06:45:00+00:00",
-   "perc": 30
-  },
-  {
-   "orszag": "br",
-   "csatorna": "TV Brasil",
-   "cim": "Júlio e Verne - Os Irmãos Gemiais",
-   "alcim": "",
-   "ev": null,
-   "kezd": "2026-12-15T11:22:00-03:00",
-   "perc": 13
-  },
-  {
-   "orszag": "ca",
-   "csatorna": "Rewind",
-   "cim": "The Light at the Edge of the World",
-   "alcim": "",
-   "ev": 1971,
-   "kezd": "2026-12-15T17:00:00+00:00",
-   "perc": 150
-  },
-  {
-   "orszag": "cz",
-   "csatorna": "Nova Cinema",
-   "cim": "Cesta na tajuplný ostrov 2",
-   "alcim": "",
-   "ev": 2012,
-   "kezd": "2026-12-15T18:10:00+01:00",
-   "perc": 110
-  },
-  {
-   "orszag": "bg",
-   "csatorna": "bTV Action",
-   "cim": "Пътешествие до центъра на земята",
-   "alcim": "",
-   "ev": null,
-   "kezd": "2026-12-15T22:00:00+02:00",
-   "perc": 120
-  },
   {
    "orszag": "ca",
    "csatorna": "Rewind",
@@ -83,6 +11,15 @@
    "perc": 150
   },
   {
+   "orszag": "es",
+   "csatorna": "La Otra",
+   "cim": "La vuelta al mundo de Willy Fog",
+   "alcim": "",
+   "ev": null,
+   "kezd": "2026-12-16T06:45:00+00:00",
+   "perc": 30
+  },
+  {
    "orszag": "ca",
    "csatorna": "Frissons TV",
    "cim": "L'île mystérieuse",
@@ -90,15 +27,6 @@
    "ev": 1961,
    "kezd": "2026-12-16T07:43:00+00:00",
    "perc": 105
-  },
-  {
-   "orszag": "es",
-   "csatorna": "Cine Español por M+",
-   "cim": "Viaje al centro de la Tierra",
-   "alcim": "",
-   "ev": 1977,
-   "kezd": "2026-12-16T10:20:00+00:00",
-   "perc": 85
   },
   {
    "orszag": "bg",
@@ -155,6 +83,24 @@
    "perc": 120
   },
   {
+   "orszag": "es",
+   "csatorna": "Cine Español por M+",
+   "cim": "Viaje al centro de la Tierra",
+   "alcim": "",
+   "ev": 1977,
+   "kezd": "2026-12-17T10:20:00+00:00",
+   "perc": 85
+  },
+  {
+   "orszag": "br",
+   "csatorna": "TV Brasil",
+   "cim": "Júlio e Verne - Os Irmãos Gemiais",
+   "alcim": "",
+   "ev": null,
+   "kezd": "2026-12-17T11:22:00-03:00",
+   "perc": 13
+  },
+  {
    "orszag": "pl",
    "csatorna": "Ale kino+",
    "cim": "W 80 dni dookoła świata",
@@ -162,6 +108,24 @@
    "ev": 2004,
    "kezd": "2026-12-17T08:55:00-06:00",
    "perc": 140
+  },
+  {
+   "orszag": "us",
+   "csatorna": "UniMas",
+   "cim": "Journey 2: The Mysterious Island",
+   "alcim": "",
+   "ev": 2012,
+   "kezd": "2026-12-18T02:00:00+00:00",
+   "perc": 120
+  },
+  {
+   "orszag": "us",
+   "csatorna": "UniMas HD (Pacific)",
+   "cim": "Journey 2: The Mysterious Island",
+   "alcim": "",
+   "ev": 2012,
+   "kezd": "2026-12-18T05:00:00+00:00",
+   "perc": 120
   },
   {
    "orszag": "au",
@@ -216,6 +180,33 @@
    "ev": null,
    "kezd": "2026-12-18T11:30:00+00:00",
    "perc": 115
+  },
+  {
+   "orszag": "pl",
+   "csatorna": "Ale kino+",
+   "cim": "W 80 dni dookoła świata",
+   "alcim": "",
+   "ev": 2004,
+   "kezd": "2026-12-19T03:55:00-06:00",
+   "perc": 145
+  },
+  {
+   "orszag": "pl",
+   "csatorna": "ZDF",
+   "cim": "In 80 Tagen um die Welt (7)",
+   "alcim": "",
+   "ev": 2021,
+   "kezd": "2026-12-19T18:30:00-06:00",
+   "perc": 50
+  },
+  {
+   "orszag": "pl",
+   "csatorna": "ZDF",
+   "cim": "In 80 Tagen um die Welt (8)",
+   "alcim": "",
+   "ev": 2021,
+   "kezd": "2026-12-19T19:20:00-06:00",
+   "perc": 45
   },
   {
    "orszag": "hu",
@@ -417,19 +408,6 @@
  "egyeb": [
   {
    "orszag": "fr",
-   "cim": "Coup de projecteur – Machines et merveilles : Les transports chez Jules Verne",
-   "fajta": "",
-   "mufaj": "",
-   "hely": "Maison de Jules Verne",
-   "varos": "Amiens",
-   "datum": "2026-12-19",
-   "ido": "",
-   "ig": "2026-12-19",
-   "idoszak": "",
-   "link": "https://www.amiens.fr/Les-evenements/Coup-de-projecteur-Machines-et-merveilles-Les-transports-chez-Jules-Verne"
-  },
-  {
-   "orszag": "fr",
    "cim": "L'aventure sur un plateau - jeux de société",
    "fajta": "exposition",
    "mufaj": "",
@@ -561,197 +539,198 @@
  "forrasok": {
   "epgshare01 BG1": {
    "ok": true,
-   "db": 2,
+   "db": 1,
    "mp": 0,
-   "atnezve": 7376
+   "atnezve": 7312
   },
   "epgshare01 TR1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 15129
+   "atnezve": 15187
   },
   "epgshare01 SE1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 13676
+   "atnezve": 13682
   },
   "epgshare01 NO1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 14308
+   "atnezve": 14330
   },
   "epgshare01 DK1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 13844
+   "atnezve": 13732
   },
   "epgshare01 FI1": {
    "ok": true,
    "db": 0,
-   "mp": 0,
-   "atnezve": 10543
+   "mp": 1,
+   "atnezve": 10546
   },
   "epgshare01 NL1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 23389
+   "atnezve": 23335
   },
   "epgshare01 MX1": {
    "ok": true,
-   "db": 2,
+   "db": 0,
    "mp": 0,
-   "atnezve": 15912
+   "atnezve": 16990
   },
   "epgshare01 CA2": {
    "ok": true,
-   "db": 4,
-   "mp": 3,
+   "db": 2,
+   "mp": 4,
    "radio": {
-    "CBHA FM CBC Radio One": 98,
-    "CBLA FM CBC Radio One": 96,
+    "CBHA FM CBC Radio One": 100,
+    "CBLA FM CBC Radio One": 97,
     "CJRT FM Radio": 25,
     "CKRY FM Radio": 21,
     "CBC Radio One AM": 25,
     "CBC Radio Two FM": 25,
     "TikTok Radio on Stingray": 25
    },
-   "atnezve": 69081
+   "atnezve": 69232
   },
   "epgshare01 BR1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 8738
+   "atnezve": 3382
   },
   "epgshare01 BR2": {
    "ok": true,
    "db": 4,
    "mp": 0,
-   "atnezve": 9171
+   "atnezve": 9243
   },
   "epgshare01 AR1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 9466
+   "atnezve": 11106
   },
   "epgshare01 CL1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 8111
+   "atnezve": 9918
   },
   "epgshare01 CO1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 9741
+   "atnezve": 9813
   },
   "epgshare01 PE1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 3143
+   "atnezve": 3164
   },
   "epgshare01 UY1": {
    "ok": true,
    "db": 0,
-   "mp": 1,
+   "mp": 2,
    "radio": {
-    "[CNUR] Union Radio Noticias": 62,
+    "[CNUR] Union Radio Noticias": 65,
     "[RCARA] Radio Caracol": 60
    },
-   "atnezve": 32943
+   "atnezve": 33091
   },
   "epgshare01 ZA1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 15152
+   "atnezve": 15156
   },
   "epgshare01 AU1": {
    "ok": true,
    "db": 6,
    "mp": 2,
-   "atnezve": 56350
+   "atnezve": 56414
   },
   "epgshare01 NZ1": {
    "ok": true,
    "db": 0,
    "mp": 0,
-   "atnezve": 7306
+   "atnezve": 7388
   },
   "epgshare01 CZ1": {
    "ok": true,
-   "db": 2,
-   "mp": 4,
+   "db": 1,
+   "mp": 5,
    "radio": {
     "ČRo Radio Praha": 182,
-    "ČRo Radio Wave": 43,
-    "Dance Radio": 42,
-    "Fajn radio": 27,
+    "ČRo Radio Wave": 41,
+    "Dance Radio": 43,
+    "Fajn radio": 28,
     "Happy Radio": 43,
     "Radio Beat": 35,
-    "Radio Expres": 27,
-    "Radio Junior (sk)": 200,
+    "Radio Expres": 28,
+    "Radio Junior (sk)": 196,
     "Radio Metropole": 23,
-    "Radio Proglas": 208,
+    "Radio Proglas": 218,
     "Radio WOW": 37,
-    "SRO4 - Radio FM": 55,
-    "BBC Radio": 293,
-    "Country Radio": 42
+    "Rock radio": 26,
+    "SRO4 - Radio FM": 54,
+    "BBC Radio": 295,
+    "Country Radio": 45
    },
-   "atnezve": 101594
+   "atnezve": 105641
   },
   "epgshare01 SK1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 18559
+   "atnezve": 18494
   },
   "epgshare01 RO1": {
    "ok": true,
    "db": 0,
-   "mp": 1,
-   "atnezve": 44418
+   "mp": 2,
+   "atnezve": 44725
   },
   "epgshare01 HR1": {
    "ok": true,
    "db": 0,
    "mp": 1,
-   "atnezve": 25291
+   "atnezve": 26705
   },
   "epgshare01 RS1": {
    "ok": true,
    "db": 0,
-   "mp": 3,
+   "mp": 4,
    "radio": {
-    "Hit FM radio": 15,
-    "Naxi radio kids": 36,
-    "Naxi radio": 120,
-    "Pink radio": 14,
-    "Play radio": 18,
-    "Radio AS FM": 18,
-    "Radio Beograd 1": 99,
-    "Radio Beograd 2/3": 113,
-    "Radio Beograd 202": 31,
-    "Radio Beseda": 73,
-    "Radio Karolina": 15,
-    "Radio Lola HD (Radiovizijski)": 33,
-    "Radio Lola": 33,
-    "Radio S TV HD": 80,
-    "Radio S1": 22,
-    "Radio Skay": 184,
-    "Red Radio": 36,
-    "TDI Radio": 18,
-    "TDI radio": 18
+    "Hit FM radio": 21,
+    "Naxi radio kids": 48,
+    "Naxi radio": 160,
+    "Pink radio": 19,
+    "Play radio": 24,
+    "Radio AS FM": 24,
+    "Radio Beograd 1": 130,
+    "Radio Beograd 2/3": 138,
+    "Radio Beograd 202": 54,
+    "Radio Beseda": 95,
+    "Radio Karolina": 20,
+    "Radio Lola HD (Radiovizijski)": 44,
+    "Radio Lola": 44,
+    "Radio S TV HD": 104,
+    "Radio S1": 28,
+    "Radio Skay": 243,
+    "Red Radio": 48,
+    "TDI Radio": 24,
+    "TDI radio": 24
    },
-   "atnezve": 71280
+   "atnezve": 83985
   },
   "epgshare01 HU1": {
    "ok": true,
@@ -760,60 +739,60 @@
    "radio": {
     "MR1-Kossuth": 292,
     "MR2-Petőfi": 48,
-    "MR3-Bartók": 94,
-    "MR4-Nemzetiségi": 65,
+    "MR3-Bartók": 95,
+    "MR4-Nemzetiségi": 67,
     "MR6-Dankó": 130
    },
-   "atnezve": 21939
+   "atnezve": 22041
   },
   "epgshare01 FR1": {
    "ok": true,
    "db": 0,
    "mp": 2,
-   "atnezve": 47877
+   "atnezve": 47568
   },
   "epgshare01 UK1": {
    "ok": true,
    "db": 0,
-   "mp": 1,
+   "mp": 2,
    "radio": {
     "Radio X": 32,
-    "RTÉ 2FM": 35,
-    "RTÉ Lyric fm": 31,
-    "RTÉ Radio 1": 58,
-    "Virgin Radio": 25,
-    "BBC 6 Music": 48,
-    "BBC R Cymru": 56,
-    "BBC R Cymru 2": 36,
-    "BBC R Foyle": 99,
-    "BBC R n Gael": 56,
+    "RTÉ 2FM": 33,
+    "RTÉ Lyric fm": 30,
+    "RTÉ Radio 1": 56,
+    "Virgin Radio": 32,
+    "BBC 6 Music": 50,
+    "BBC R Cymru": 49,
+    "BBC R Cymru 2": 35,
+    "BBC R Foyle": 91,
+    "BBC R n Gael": 54,
     "BBC R Scot.": 38,
-    "BBC R Ulster": 87,
-    "BBC R Wales": 57,
-    "BBC R1": 70,
-    "BBC R1X": 68,
-    "BBC R2": 52,
-    "BBC R3": 50,
-    "BBC R4 Ex": 186,
-    "BBC R4 FM": 160,
-    "BBC R5L": 45,
-    "BBC R5SX": 22,
-    "BFBS Radio": 36,
+    "BBC R Ulster": 75,
+    "BBC R Wales": 55,
+    "BBC R1": 69,
+    "BBC R1X": 72,
+    "BBC R2": 48,
+    "BBC R3": 45,
+    "BBC R4 Ex": 203,
+    "BBC R4 FM": 153,
+    "BBC R5L": 42,
+    "BBC R5SX": 20,
+    "BFBS Radio": 38,
     "Panjab Radio": 48,
     "BBC Radio Sussex": 27,
-    "Greatest Hits Radio (West Sussex)": 33,
+    "Greatest Hits Radio (West Sussex)": 32,
     "More Radio Mid Sussex": 20,
-    "BBC Radio Bristol 94.9FM": 27,
-    "BBC Radio Bristol 104.6FM": 27,
-    "BBC Radio Bristol DAB": 27
+    "BBC Radio Bristol 94.9FM": 29,
+    "BBC Radio Bristol 104.6FM": 29,
+    "BBC Radio Bristol DAB": 29
    },
-   "atnezve": 42267
+   "atnezve": 42210
   },
   "epgshare01 DE1": {
    "ok": true,
    "db": 0,
-   "mp": 1,
-   "atnezve": 27057
+   "mp": 2,
+   "atnezve": 27153
   },
   "epgshare01 IT1": {
    "ok": true,
@@ -822,121 +801,121 @@
    "radio": {
     "Radio Italia TV HD": 42,
     "Radio Italia Trend Tv HD": 7,
-    "Virgin Radio": 433,
-    "RaiRadio2": 90
+    "Virgin Radio": 446,
+    "RaiRadio2": 95
    },
-   "atnezve": 20352
+   "atnezve": 20559
   },
   "epgshare01 ES1": {
    "ok": true,
    "db": 2,
    "mp": 1,
-   "atnezve": 21808
+   "atnezve": 21251
   },
   "epgshare01 PT1": {
    "ok": true,
    "db": 1,
    "mp": 1,
-   "atnezve": 21633
+   "atnezve": 21582
   },
   "epgshare01 PL1": {
    "ok": true,
-   "db": 2,
-   "mp": 4,
+   "db": 6,
+   "mp": 5,
    "radio": {
-    "Radio Nowy Świat": 49,
+    "Radio Nowy Świat": 52,
     "Polskie Radio Program 1": 279,
-    "Polskie Radio Program 2": 155,
-    "Radio Silesia": 38,
-    "Czwórka Polskie Radio": 46,
-    "Czwórka Polskie Radio HD": 46
+    "Polskie Radio Program 2": 141,
+    "Radio Silesia": 36,
+    "Czwórka Polskie Radio": 47,
+    "Czwórka Polskie Radio HD": 47
    },
-   "atnezve": 107971
+   "atnezve": 106992
   },
   "epgshare01 CH1": {
    "ok": true,
    "db": 0,
-   "mp": 3,
+   "mp": 4,
    "radio": {
     "Radio Ticino Channel": 59,
-    "Radio Pilatus TV": 18,
+    "Radio Pilatus TV": 20,
     "Radio Italia TV": 39
    },
-   "atnezve": 86177
+   "atnezve": 86140
   },
   "epgshare01 BE2": {
    "ok": true,
    "db": 0,
-   "mp": 3,
+   "mp": 4,
    "radio": {
-    "Radio Bremen HD": 168,
-    "Radio Contact Vision": 30,
-    "BBC Radio 1 Xtra": 69,
-    "BBC Radio 2": 50,
-    "BBC Radio 3": 51,
-    "BBC Radio 4 Extra": 190,
-    "BBC Radio London": 27,
+    "Radio Bremen HD": 175,
+    "Radio Contact Vision": 29,
+    "BBC Radio 1 Xtra": 72,
+    "BBC Radio 2": 49,
+    "BBC Radio 3": 46,
+    "BBC Radio 4 Extra": 206,
+    "BBC Radio London": 29,
     "Virgin Radio": 25,
-    "Radio Zeta": 43,
+    "Radio Zeta": 44,
     "Radio Italia TV": 38,
     "Radio Italia Live": 17
    },
-   "atnezve": 75197
+   "atnezve": 76334
   },
   "epgshare01 US2": {
    "ok": true,
-   "db": 6,
-   "mp": 3,
+   "db": 5,
+   "mp": 4,
    "radio": {
-    "3ABN Radio Network": 168,
-    "Rai Radio 1": 208,
+    "3ABN Radio Network": 171,
+    "Rai Radio 1": 214,
     "Little Saigon Radio Channel": 24,
-    "YTN Radio Korea": 120
+    "YTN Radio Korea": 125
    },
-   "atnezve": 82961
+   "atnezve": 83309
   },
   "iptvx.one RU": {
    "ok": true,
    "db": 0,
-   "mp": 10,
+   "mp": 15,
    "radio": {
-    "Радио Дорожное": 94,
-    "Magic Radio [BG]": 18,
-    "NO EPG Radio (заглушка)": 24,
-    "Olsib Radio FHD": 81,
-    "Polskie Radio 1 [PL]": 109,
-    "Polskie Radio 2 [PL]": 64,
-    "Радио 1": 107,
-    "Радио для Двоих": 22,
-    "Радио Град Петров": 16,
-    "Radio Italia TV [IT]": 22,
-    "Радио Комсомольская правда": 55,
-    "Радио Маяк": 36,
-    "Радио Мир": 136,
-    "Радио Монте-Карло": 7,
-    "Радио 7 на семи холмах": 28,
-    "Радио Родных Дорог": 144,
-    "Радио России": 126,
-    "Радио Шансон": 16,
-    "Телеканал Радио Страна ФМ": 43,
-    "Радио Ваня": 34,
-    "Радио Звезда": 51,
-    "Русское радио": 144,
-    "TEAM Авторадио": 531
+    "Радио Дорожное": 113,
+    "Magic Radio [BG]": 21,
+    "NO EPG Radio (заглушка)": 28,
+    "Olsib Radio FHD": 93,
+    "Polskie Radio 1 [PL]": 133,
+    "Polskie Radio 2 [PL]": 74,
+    "Радио 1": 122,
+    "Радио для Двоих": 25,
+    "Радио Град Петров": 138,
+    "Radio Italia TV [IT]": 26,
+    "Радио Комсомольская правда": 125,
+    "Радио Маяк": 73,
+    "Радио Мир": 305,
+    "Радио Монте-Карло": 14,
+    "Радио 7 на семи холмах": 66,
+    "Радио Родных Дорог": 172,
+    "Радио России": 145,
+    "Радио Шансон": 18,
+    "Телеканал Радио Страна ФМ": 51,
+    "Радио Ваня": 79,
+    "Радио Звезда": 128,
+    "Русское радио": 167,
+    "TEAM Авторадио": 655
    },
-   "atnezve": 249150
+   "atnezve": 290190
   },
   "France Culture": {
    "ok": true,
    "db": 0,
-   "mp": 13,
-   "atnezve": 228
+   "mp": 12,
+   "atnezve": 227
   },
   "France Inter": {
    "ok": true,
    "db": 0,
-   "mp": 13,
-   "atnezve": 185
+   "mp": 11,
+   "atnezve": 182
   },
   "Deutschlandfunk Kultur": {
    "ok": true,
@@ -947,24 +926,24 @@
   "Deutschlandfunk": {
    "ok": true,
    "db": 0,
-   "mp": 15,
+   "mp": 16,
    "atnezve": 252
   },
   "Ö1": {
    "ok": true,
    "db": 0,
-   "mp": 20,
-   "atnezve": 338
+   "mp": 19,
+   "atnezve": 334
   },
   "port.hu események": {
    "ok": true,
    "db": 0,
-   "mp": 16
+   "mp": 14
   },
   "unidivers.fr": {
    "ok": true,
    "db": 12,
-   "mp": 37
+   "mp": 36
   },
   "port.hu tévé": {
    "ok": true,
@@ -974,12 +953,12 @@
   "port.hu": {
    "ok": true,
    "db": 1,
-   "mp": 111
+   "mp": 104
   },
   "jegy.hu": {
    "ok": true,
    "db": 3,
-   "mp": 33
+   "mp": 35
   },
   "BBC rádió": {
    "ok": true,
@@ -999,29 +978,28 @@
   "Nantes (data.nantesmetropole.fr)": {
    "ok": true,
    "db": 6,
-   "mp": 3,
+   "mp": 2,
    "atnezve": 43
   },
   "Amiens (amiens.fr)": {
-   "ok": true,
-   "db": 1,
-   "mp": 76,
-   "atnezve": 370
+   "ok": false,
+   "hiba": "The read operation timed out",
+   "mp": 126
   },
   "atgtickets.com": {
-   "ok": false,
-   "hiba": "HTTP Error 403: Forbidden",
-   "mp": 3
+   "ok": true,
+   "db": 0,
+   "mp": 18
   },
   "offi.fr": {
    "ok": true,
    "db": 0,
-   "mp": 14
+   "mp": 15
   },
   "allocine.fr": {
    "ok": true,
    "db": 0,
-   "mp": 20
+   "mp": 15
   },
   "comingsoon.it": {
    "ok": true,
@@ -1031,20 +1009,20 @@
   "sensacine.com": {
    "ok": true,
    "db": 0,
-   "mp": 25,
-   "atnezve": 203
+   "mp": 23,
+   "atnezve": 204
   },
   "picturehouses.com": {
    "ok": true,
    "db": 0,
-   "mp": 2,
-   "atnezve": 206
+   "mp": 4,
+   "atnezve": 200
   },
   "filmweb.pl": {
    "ok": true,
    "db": 0,
    "mp": 3,
-   "atnezve": 161
+   "atnezve": 143
   },
   "film.at": {
    "ok": true,
@@ -1055,13 +1033,13 @@
   "rottentomatoes.com": {
    "ok": true,
    "db": 0,
-   "mp": 2,
+   "mp": 1,
    "atnezve": 28
   },
   "ticketmaster": {
    "ok": true,
    "db": 0,
-   "mp": 39,
+   "mp": 40,
    "proba": 10000,
    "atnezve": 53
   }
